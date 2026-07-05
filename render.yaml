@@ -10,8 +10,7 @@ services:
     runtime: python
     plan: free
     buildCommand: "pip install -r requirements.txt && python manage.py collectstatic --no-input"
-    preDeployCommand: "python manage.py migrate"
-    startCommand: "gunicorn core.wsgi:application"
+    startCommand: "python manage.py migrate && gunicorn core.wsgi:application"
     healthCheckPath: /healthz/
     domains:
       - studywithrifaat.com
