@@ -1,0 +1,89 @@
+{% extends "tutoring/base.html" %}
+{% block title %}Home | Study with Rifaat{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-copy">
+        <p class="eyebrow">One-on-one tutoring</p>
+        <h1>Programming, Mathematics & Physics Tutoring</h1>
+        <p class="subjects">C++ • Python • Django • Algebra • Calculus • Physics</p>
+        <p class="description">
+            Personalized lessons that help students understand hard concepts,
+            solve problems confidently, and build real skill.
+        </p>
+        <div class="hero-actions">
+            <a class="btn" href="https://wa.me/966505466078?text=Hi%20Rifaat%2C%20I%20want%20to%20book%20a%20tutoring%20session." target="_blank" rel="noopener">
+                Book on WhatsApp
+            </a>
+            <a class="btn secondary-btn" href="tel:+966505466078">+966 50 546 6078</a>
+        </div>
+    </div>
+
+    <div class="hero-panel">
+        <div class="panel-top">
+            <p class="panel-label">Lesson Focus</p>
+            <span class="live-pill">Live</span>
+        </div>
+
+        <div class="progress-card">
+            <span>Concept clarity</span>
+            <div class="progress-track">
+                <div class="progress-fill one"></div>
+            </div>
+        </div>
+
+        <div class="progress-card">
+            <span>Problem solving</span>
+            <div class="progress-track">
+                <div class="progress-fill two"></div>
+            </div>
+        </div>
+
+        <ul>
+            <li>Clear explanations</li>
+            <li>Guided problem solving</li>
+            <li>Practice after each session</li>
+        </ul>
+    </div>
+</section>
+
+<section class="section">
+    <div class="section-heading">
+        <p class="eyebrow">Subjects</p>
+        <h2>Subjects I Teach</h2>
+    </div>
+
+    <div class="cards">
+        <div class="card">
+            <span class="card-number">01</span>
+            <h3>Programming</h3>
+            <p>C++, Python, Django, problem solving, and backend development.</p>
+        </div>
+
+        <div class="card">
+            <span class="card-number">02</span>
+            <h3>Mathematics</h3>
+            <p>Algebra, calculus, functions, proofs, and exam preparation.</p>
+        </div>
+
+        <div class="card">
+            <span class="card-number">03</span>
+            <h3>Physics</h3>
+            <p>Mechanics, electricity, formulas, and conceptual understanding.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div>
+        <p class="eyebrow">Method</p>
+        <h2>Learn with structure</h2>
+    </div>
+    <div>
+        <p>Each lesson focuses on understanding the idea first, then practicing until it becomes natural.</p>
+        <a class="cta-link" href="https://wa.me/966505466078?text=Hi%20Rifaat%2C%20I%20want%20to%20book%20a%20tutoring%20session." target="_blank" rel="noopener">
+            Message me on WhatsApp
+        </a>
+    </div>
+</section>
+{% endblock %}

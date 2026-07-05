@@ -1,0 +1,40 @@
+
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Study with Rifaat{% endblock %}</title>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}?v=7">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a class="logo" href="/">Rifaat Tutoring</a>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/about/">About</a></li>
+            <li><a href="/subjects/">Subjects</a></li>
+            <li><a href="/contact/">Contact</a></li>
+        </ul>
+
+        <a class="nav-whatsapp" href="https://wa.me/966505466078?text=Hi%20Rifaat%2C%20I%20want%20to%20book%20a%20tutoring%20session." target="_blank" rel="noopener">
+            WhatsApp
+        </a>
+    </nav>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <footer>
+        <p>© 2026 Rifaat Tutoring</p>
+    </footer>
+</body>
+</html>
