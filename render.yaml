@@ -23,7 +23,7 @@ services:
       - key: DEBUG
         value: "False"
       - key: ALLOWED_HOSTS
-        value: "studywithrifaat.com,www.studywithrifaat.com"
+        value: "studywithrifaat.com,www.studywithrifaat.com,.onrender.com"
       - key: CSRF_TRUSTED_ORIGINS
         value: "https://studywithrifaat.com,https://www.studywithrifaat.com"
       - key: DATABASE_URL
